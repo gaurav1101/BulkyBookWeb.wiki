@@ -8,6 +8,7 @@ Some of the important concepts covered.
 6. DB seeding
 7. Deployment on azure server.
 8. Razor pages.
+9. using datatable in JS to render grid and bind data.
 and many more important concepts like sending email using mailkit, payment feature using stripe. etc.
 
 NOTE: for original code visit below url:
